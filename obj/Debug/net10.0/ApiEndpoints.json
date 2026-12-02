@@ -1,0 +1,97 @@
+[
+  {
+    "ContainingType": "HM_webapi_7.Controllers.ProductImagesController",
+    "Method": "AddImage",
+    "RelativePath": "api/add-image",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "image",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HM_webapi_7.Controllers.ShopController",
+    "Method": "AddProduct",
+    "RelativePath": "api/add-product",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "product",
+        "Type": "HM_webapi_7.ModelDto.ProductEntityDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HM_webapi_7.Controllers.ProductImagesController",
+    "Method": "DeleteImage",
+    "RelativePath": "api/delete-image/{productId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HM_webapi_7.Controllers.ShopController",
+    "Method": "DeleteProduct",
+    "RelativePath": "api/delete-product/{productId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HM_webapi_7.Controllers.ShopController",
+    "Method": "GetProducts",
+    "RelativePath": "api/get-products",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HM_webapi_7.Controllers.ShopController",
+    "Method": "UpdateProduct",
+    "RelativePath": "api/update-product",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "product",
+        "Type": "HM_webapi_7.Model.ProductEntity",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
